@@ -121,7 +121,7 @@ fyqy-ai-agent/
 
 ## 🌐 官方站点与关联开源项目
 
-本仓库由 **晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心** 维护，是飞虹智 klAI 开源生态的一部分。
+本仓库由 **晋江市虹启智信息咨询工作室 · 飞扬研发中心** 维护，是飞虹智 klAI 开源生态的一部分。
 
 - 🏠 **官方网站**：[https://klai.top](https://klai.top) — 飞虹智 klAI · 泉州制造业 AI 服务商
 - 📦 **开源矩阵**：[https://klai.top/opensource.html](https://klai.top/opensource.html) — 全部开源项目一览
