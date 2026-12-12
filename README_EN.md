@@ -1,4 +1,4 @@
-# Feihongzhi · Enterprise AI All-in-One Platform
+# Hongqizhi · Enterprise AI All-in-One Platform
 
 > 🏭 An AI-native, all-in-one management platform for small and medium manufacturing enterprises
 >
@@ -120,9 +120,9 @@ fyqy-ai-agent/
 
 ## 🌐 Official Site & Related Projects
 
-Maintained by **Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center**, part of the Feihongzhi klAI open-source ecosystem.
+Maintained by **Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center**, part of the Hongqizhi klAI open-source ecosystem.
 
-- 🏠 **Official site**: [https://klai.top](https://klai.top) — Feihongzhi klAI · Quanzhou manufacturing-AI service provider
+- 🏠 **Official site**: [https://klai.top](https://klai.top) — Hongqizhi klAI · Quanzhou manufacturing-AI service provider
 - 📦 **Open-source matrix**: [https://klai.top/opensource.html](https://klai.top/opensource.html) — all open-source projects
 - 📚 **AI Knowledge Base**: [https://kb.klai.top](https://kb.klai.top) — product docs & smart Q&A (MaxKB-powered)
 
@@ -131,11 +131,11 @@ Maintained by **Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. �
 | Project | Description |
 |------|------|
 | [GEO-SaaS](https://github.com/wch887292/geo-saa) | AI-driven GEO search-optimization platform |
-| [Feihongzhi Enterprise AI Platform](https://github.com/wch887292/fyqy-ai-agent) | SME AI-native all-in-one platform (this repo) |
+| [Hongqizhi Enterprise AI Platform](https://github.com/wch887292/fyqy-ai-agent) | SME AI-native all-in-one platform (this repo) |
 | [FyqyClaw](https://github.com/wch887292/FyqyClaw) | Full-process AI dev tool (IDE + AI Agent) |
 | [StarSleep AI](https://github.com/wch887292/xmai) | Sleep-health WeChat mini-program + private Node backend |
 
-> ⭐ If this project helps you, please **Star** and share to help more people discover the Feihongzhi open-source ecosystem!
+> ⭐ If this project helps you, please **Star** and share to help more people discover the Hongqizhi open-source ecosystem!
 
 ## 📄 License
 
@@ -162,4 +162,4 @@ Issues and Pull Requests are welcome!
 
 > 💡 **Tip**: This project is out-of-the-box; no extra config needed to experience full features. If you hit issues, open an Issue.
 
-*Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center · Lead: Wu Cihong*
+*Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center · Lead: Wu Cihong*
